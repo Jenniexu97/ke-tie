@@ -59,3 +59,7 @@ curl -X POST "$APP_URL/api/dispatch" \
 ```
 
 这个地址要能通过应用自己的登录门。请求必须带 `Sec-Fetch-Site: none`，或带上来源；浏览器跨站提交会被拒绝。
+
+## 许可
+
+本仓库以 MIT 许可发布。全文见 [LICENSE](LICENSE)。
