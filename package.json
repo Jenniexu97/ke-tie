@@ -2,6 +2,7 @@
   "name": "ke-tie",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "dev": "env -u DATABASE_URL next dev -H 127.0.0.1 -p 3847",
     "build": "next build && node scripts/migrate.mjs",
